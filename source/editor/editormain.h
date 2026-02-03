@@ -34,10 +34,10 @@
 
 #include <malloc.h>
 #include <iostream>
-#include "..\gui\guimain.h"
+#include "../gui/guimain.h"
 #include "mapData.h"
-#include "..\utils\dataformat.h"
-#include "..\input\inputmouse.h"
+#include "../utils/dataformat.h"
+#include "../input/inputmouse.h"
 #include "particleemitter.h"
 
 using namespace std;

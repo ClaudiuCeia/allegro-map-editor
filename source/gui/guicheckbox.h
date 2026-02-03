@@ -31,7 +31,7 @@
 #define GUICHECKBOX_H
 
 #include <string>
-#include "..\input\inputmouse.h"
+#include "../input/inputmouse.h"
 #include "guiresources.h"
 #include "guiData.h"
 

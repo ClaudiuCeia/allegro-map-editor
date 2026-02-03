@@ -33,13 +33,13 @@
 #include "guiframe.h"
 #include "guicheckbox.h"
 #include "guiscrollbar.h"
-#include "..\input\inputmouse.h"
+#include "../input/inputmouse.h"
 #include "guitextfield.h"
 #include "guiresources.h"
 #include "guilabel.h"
-#include "..\editor\editormain.h"
-#include "..\editor\tilesetmain.h"
-#include "..\editor\minimapmain.h"
+#include "../editor/editormain.h"
+#include "../editor/tilesetmain.h"
+#include "../editor/minimapmain.h"
 
 #define STATE_NEWMAP    0
 #define STATE_LOADMAP   1

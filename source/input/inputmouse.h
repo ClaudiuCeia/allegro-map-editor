@@ -30,7 +30,7 @@
 #define INPUTMOUSE_H
 
 #include <allegro.h>
-#include "..\gui\cursorData.h"
+#include "../gui/cursorData.h"
 
 #define DEFAULT -1
 

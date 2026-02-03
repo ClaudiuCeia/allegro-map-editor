@@ -32,7 +32,7 @@
 
 #include <string>
 #include "guiresources.h"
-#include "..\input\inputmouse.h"
+#include "../input/inputmouse.h"
 
 using namespace std;
 

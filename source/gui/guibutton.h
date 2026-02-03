@@ -31,7 +31,7 @@
 #define GUIBUTTON_H_INCLUDED
 
 #include <string>
-#include "..\input\inputmouse.h"
+#include "../input/inputmouse.h"
 #include "guiData.h"
 #include "guiresources.h"
 

@@ -1,3 +1,23 @@
 Old and crappy.
 
 Built in 2009 using C++ and the game library Allegro 4.2.2.
+
+Builds (cross-platform, best effort) are provided via CMake.
+
+Linux (Fedora, Ubuntu, etc.):
+1. Install Allegro 4 development headers.
+2. Run the helper: `./build.sh`
+3. Run from `bin/` to pick up data files: `cd bin && ../build-cmake/bin/allmap-editor`
+
+Windows (MinGW or MSVC):
+1. Install Allegro 4 and note its root path (contains `include/allegro.h` and `lib`).
+2. Configure with `ALLEGRO4_ROOT`: `cmake -S . -B build-cmake -DALLEGRO4_ROOT=C:\path\to\allegro4`
+3. Build: `cmake --build build-cmake`
+
+macOS:
+1. Install Allegro 4 development headers (if available on your system).
+2. Configure: `cmake -S . -B build-cmake`
+3. Build: `cmake --build build-cmake`
+
+CI:
+- GitHub Actions builds on Linux using Allegro 4 from apt.

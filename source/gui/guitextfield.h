@@ -33,7 +33,7 @@
 #include <allegro.h>
 
 #include <string>
-#include "..\input\inputmouse.h"
+#include "../input/inputmouse.h"
 #include "guiData.h"
 #include "guiresources.h"
 

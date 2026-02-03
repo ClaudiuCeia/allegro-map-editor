@@ -31,7 +31,7 @@
 #define GUISCROLLBAR_H
 
 #include <string>
-#include "..\input\inputmouse.h"
+#include "../input/inputmouse.h"
 
 using namespace std;
 

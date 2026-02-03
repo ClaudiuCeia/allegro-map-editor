@@ -30,8 +30,8 @@
 #define TILESETMAIN_H
 
 #include "editormain.h"
-#include "..\gui\guimain.h"
-#include "..\input\inputmouse.h"
+#include "../gui/guimain.h"
+#include "../input/inputmouse.h"
 
 /** \def PREVIOUS, NEXT
 *** \brief Used for code readabilty

@@ -15,11 +15,11 @@
 // THE SOFTWARE.
 ///////////////////////////////////////////////////////////////////////////////
 
-#include "gui\guimain.h"
-#include "editor\editormain.h"
-#include "editor\tilesetmain.h"
-#include "editor\minimapmain.h"
-#include "utils\dataformat.h"
+#include "gui/guimain.h"
+#include "editor/editormain.h"
+#include "editor/tilesetmain.h"
+#include "editor/minimapmain.h"
+#include "utils/dataformat.h"
 
 //BUG: Editor returns -1 if it doesn't find the map file, check the loadMap() function
 

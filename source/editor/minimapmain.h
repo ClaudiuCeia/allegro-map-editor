@@ -30,7 +30,7 @@
 #define MINIMAPMAIN_H
 
 #include "editormain.h"
-#include "..\gui\guimain.h"
+#include "../gui/guimain.h"
 
 #define MAX_SIZE 100
 
